@@ -1,0 +1,8 @@
+.env
+.env.*
+*.local
+
+# Inclure explicitement la config Claude Code du projet
+# (ignorée par défaut par le gitignore global ~/.config/git/ignore)
+!/.claude/
+!/.claude/**
