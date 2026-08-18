@@ -109,8 +109,22 @@ a {
   color: var(--text-dim);
 }
 
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
 .topbar-loc {
   color: var(--text-dim);
+}
+
+.topbar-visits {
+  color: var(--text-dim);
+}
+
+.topbar-visits #visit-count {
+  color: var(--text);
 }
 
 /* Hero */
@@ -333,6 +347,10 @@ a {
     flex-direction: column;
     align-items: flex-start;
     gap: 4px;
+  }
+
+  .topbar-right {
+    gap: 12px;
   }
 }
 
